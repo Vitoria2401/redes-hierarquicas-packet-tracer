@@ -1,7 +1,10 @@
 # Atividade Prática - Rede Hierárquica
 
 ## 🎥 Demonstração em Vídeo
-▶️ [Assistir ao vídeo da demonstração no Google Drive]((https://drive.google.com/file/d/1GSdADx4nYV7SzJTo6kr5-xKxHA00DfVA/view?usp=sharing).)
+▶️ [Assistir ao vídeo da demonstração no Google Drive]
+https://drive.google.com/file/d/1GSdADx4nYV7SzJTo6kr5-xKxHA00DfVA/view?usp=sharing
+
+
 
 ---
 
